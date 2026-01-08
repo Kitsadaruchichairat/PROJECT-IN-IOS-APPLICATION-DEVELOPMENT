@@ -91,7 +91,7 @@ struct EditProfileView: View {
         let url = URL(string: "https://api.imgur.com/3/image")!
         var request = URLRequest(url: url)
         request.httpMethod = "POST"
-        request.setValue("Client-ID e69d5400ab3c44e", forHTTPHeaderField: "Authorization")
+        request.setValue("Client-ID \(Config.imgurClientID)", forHTTPHeaderField: "Authorization")
 
         let boundary = UUID().uuidString
         request.setValue("multipart/form-data; boundary=\(boundary)", forHTTPHeaderField: "Content-Type")

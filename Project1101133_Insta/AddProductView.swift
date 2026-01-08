@@ -23,7 +23,7 @@ func saveProductToFirestore(_ product: ShopProduct, userId: String) {
 }
 
 func uploadToImgur(image: UIImage, completion: @escaping (String?) -> Void) {
-    let apiKey = "2a5fd86575cf67bea177f0cec82691c4" // ใช้ API key ที่คุณมี
+    let apiKey = Config.imgbbAPIKey
     guard let url = URL(string: "https://api.imgbb.com/1/upload?key=\(apiKey)"),
           let imageData = image.jpegData(compressionQuality: 0.8) else {
         completion(nil)

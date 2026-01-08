@@ -143,7 +143,7 @@ struct CreatePostView: View {
             return
         }
 
-        let apiKey = "2a5fd86575cf67bea177f0cec82691c4"
+        let apiKey = Config.imgbbAPIKey
         let url = URL(string: "https://api.imgbb.com/1/upload?key=\(apiKey)")!
         var request = URLRequest(url: url)
         request.httpMethod = "POST"
